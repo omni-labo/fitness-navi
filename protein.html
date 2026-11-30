@@ -5,58 +5,102 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>プロテインの選び方｜ホエイとソイの違い、成分表示の見方、飲むタイミング｜おうちフィットネスナビ</title>
 <meta name="description" content="ホエイプロテインとソイプロテインの違い、1食あたりのたんぱく質量など成分表示の見方、飲むタイミングについての一般的な考え方を解説します。">
-<script src="https://cdn.tailwindcss.com"></script>
-<style>body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-[#FFF6F1] text-stone-800 antialiased">
+<body>
+<div class="progress" id="progress"></div>
 
-<header class="bg-white border-b border-red-100 sticky top-0 z-40">
-  <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
-    <a href="index.html" class="font-bold text-lg text-stone-800">おうちフィットネス<span class="text-red-600">ナビ</span></a>
-    <nav class="text-sm space-x-4">
-      <a href="index.html#articles" class="text-stone-600 hover:text-red-600">記事一覧</a>
-      <a href="privacy.html" class="text-stone-600 hover:text-red-600">運営者情報</a>
-    </nav>
-  </div>
+<header class="site-head">
+<div class="site-head-in">
+<a href="index.html" class="logo">おうちフィットネス<span class="accent">ナビ</span><small>HOME FITNESS NAVI</small></a>
+<nav class="site-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#categories">カテゴリ</a>
+<a href="privacy.html">運営者情報</a>
+</nav>
+</div>
 </header>
 
-<main class="max-w-3xl mx-auto px-4 py-10">
-  <p class="text-xs font-bold text-red-600 bg-red-50 inline-block px-2 py-1 rounded">栄養補助</p>
-  <h1 class="text-2xl sm:text-3xl font-bold mt-3 leading-snug">プロテインの選び方｜ホエイとソイの違い、成分表示の見方、飲むタイミング</h1>
+<main class="wrap-narrow">
+<nav class="crumbs">
+<a href="index.html">トップ</a><span class="sep">›</span><span>栄養補助</span><span class="sep">›</span><span>プロテインの選び方</span>
+</nav>
 
-  <div class="bg-white rounded-2xl border border-red-100 p-6 mt-6 space-y-5 leading-relaxed text-[15px]">
-    <h2 class="font-bold text-lg border-l-4 border-red-600 pl-3">プロテインは「たんぱく質を補う食品」</h2>
-    <p>市販のプロテインパウダーは、食事だけでは不足しがちなたんぱく質を手軽に補うための食品です。あくまで食事の補助という位置づけで、基本は日々の食事から栄養を取ることが大切とされています。たんぱく質の必要量は体重や活動量によって異なり、厚生労働省の「日本人の食事摂取基準」では成人で1日およそ50〜65g（推奨量）が示されています。</p>
+<span class="kicker">栄養補助</span>
+<h1 class="article-title">プロテインの選び方｜ホエイとソイの違い、成分表示の見方、飲むタイミング</h1>
+<p class="lede">ホエイプロテインとソイプロテインの違い、1食あたりのたんぱく質量など成分表示の見方、飲むタイミングについての一般的な考え方を解説します。</p>
+<div class="byline">
+<span class="who">フィットネスラボ編集部</span>
+<span>公開：2026年11月26日</span>
+<span>読了目安：約3分</span>
+</div>
+<p class="pr-note">※この記事にはアフィリエイト広告（PR）が含まれます。</p>
 
-    <h2 class="font-bold text-lg border-l-4 border-red-600 pl-3">ホエイとソイ、原料の違い</h2>
-    <ul class="list-disc pl-6 space-y-1">
+<figure class="photo">
+<img src="https://images.pexels.com/photos/28455328/pexels-photo-28455328.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="シェイカーボトルを持つ男性">
+<figcaption>Photo: Pexels</figcaption>
+</figure>
+
+<nav class="toc">
+<p class="toc-title">目次</p>
+<ol>
+<li><a href="#s1">プロテインは「たんぱく質を補う食品」</a></li>
+<li><a href="#s2">ホエイとソイ、原料の違い</a></li>
+<li><a href="#s3">成分表示で見るポイント</a></li>
+<li><a href="#s4">飲むタイミングの一般的な考え方</a></li>
+<li><a href="#s5">チェックリスト</a></li>
+</ol>
+</nav>
+
+<div class="prose">
+<section id="s1">
+<h2><span class="no">01</span>プロテインは「たんぱく質を補う食品」</h2>
+<p>市販のプロテインパウダーは、食事だけでは不足しがちなたんぱく質を手軽に補うための食品です。あくまで食事の補助という位置づけで、基本は日々の食事から栄養を取ることが大切とされています。たんぱく質の必要量は体重や活動量によって異なり、厚生労働省の「日本人の食事摂取基準」では成人で1日およそ50〜65g（推奨量）が示されています。</p>
+</section>
+
+<section id="s2">
+<h2><span class="no">02</span>ホエイとソイ、原料の違い</h2>
+<ul>
       <li><strong>ホエイプロテイン</strong>：牛乳由来。水に溶かすとさらっとした飲み口のものが多く、運動後に飲む用途で選ばれることが多いタイプです</li>
       <li><strong>ソイプロテイン</strong>：大豆由来。腹持ちのよさをうたう製品が多く、間食の置き換えなどに使われることがあります</li>
       <li>そのほか、カゼイン（牛乳由来）や、えんどう豆などの植物性ブレンドもあります</li>
     </ul>
     <p>どちらが優れているというより、味の好み、溶けやすさ、乳製品でお腹の調子が気になるかどうかなどで選ぶのが一般的です。価格は1kgあたり数千円台が中心で、含有量やブランドで幅があります。</p>
+</section>
 
-    <h2 class="font-bold text-lg border-l-4 border-red-600 pl-3">成分表示で見るポイント</h2>
-    <ul class="list-disc pl-6 space-y-1">
+<figure class="photo mid">
+<img src="https://images.pexels.com/photos/7965973/pexels-photo-7965973.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="シェイカーを振る様子">
+<figcaption>Photo: Pexels</figcaption>
+</figure>
+
+<section id="s3">
+<h2><span class="no">03</span>成分表示で見るポイント</h2>
+<ul>
       <li><strong>1食あたりのたんぱく質量</strong>：製品によって15〜25g程度と幅があります</li>
       <li><strong>1食あたりのエネルギーと糖質</strong>：甘味料入りのフレーバーは糖質を含むものがあります</li>
       <li><strong>原材料とアレルギー表示</strong>：乳・大豆などのアレルギーがある方は必ず確認してください</li>
       <li><strong>1食あたりの価格</strong>：内容量と1食分の使用量から計算すると比較しやすくなります</li>
     </ul>
+</section>
 
-    <h2 class="font-bold text-lg border-l-4 border-red-600 pl-3">飲むタイミングの一般的な考え方</h2>
-    <p>「運動後30分以内でないと意味がない」という説を耳にすることがありますが、現在の一般的な考え方では、1日の総摂取量を確保することの方が大切とされることが多いようです。運動後、朝食時、間食代わりなど、自分の生活リズムの中で無理なく続けられるタイミングで取り入れるのが現実的です。水や牛乳に溶かすタイプが主流で、シェイカーがあると溶かしやすくなります。</p>
+<section id="s4">
+<h2><span class="no">04</span>飲むタイミングの一般的な考え方</h2>
+<p>「運動後30分以内でないと意味がない」という説を耳にすることがありますが、現在の一般的な考え方では、1日の総摂取量を確保することの方が大切とされることが多いようです。運動後、朝食時、間食代わりなど、自分の生活リズムの中で無理なく続けられるタイミングで取り入れるのが現実的です。水や牛乳に溶かすタイプが主流で、シェイカーがあると溶かしやすくなります。</p>
+</section>
 
-    <h2 class="font-bold text-lg border-l-4 border-red-600 pl-3">チェックリスト</h2>
-    <ul class="list-disc pl-6 space-y-1">
-      <li>原料（ホエイ／ソイなど）と味の好みで選んだ</li>
-      <li>1食あたりのたんぱく質量と価格を確認した</li>
-      <li>アレルギー表示を確認した</li>
-    </ul>
-    <p class="text-sm text-stone-500">※腎臓などに持病のある方や、食事制限を受けている方は、プロテインの利用前に医師・管理栄養士にご相談ください。本記事は一般的な知識の紹介であり、効果を保証するものではありません。</p>
-  </div>
+<section id="s5">
+<h2><span class="no">05</span>チェックリスト</h2>
+<ul class="check">
+<li><input type="checkbox"><span class="tx">原料（ホエイ／ソイなど）と味の好みで選んだ</span></li>
+<li><input type="checkbox"><span class="tx">1食あたりのたんぱく質量と価格を確認した</span></li>
+<li><input type="checkbox"><span class="tx">アレルギー表示を確認した</span></li>
+</ul>
+    <p>※腎臓などに持病のある方や、食事制限を受けている方は、プロテインの利用前に医師・管理栄養士にご相談ください。本記事は一般的な知識の紹介であり、効果を保証するものではありません。</p>
+  
 
-  <div class="mt-8">
     <p style="text-align:center;margin:16px 0;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+A0T06A+4ZUQ+HV7V6" rel="nofollow">女性のためのプロテイン【私の完全美容食】</a><img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BGUDO+A0T06A+4ZUQ+HV7V6" alt=""></p>
     <div style="text-align:center;margin:16px 0;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+A0T06A+4ZUQ+HVV0H" rel="nofollow"><img border="0" width="300" height="250" alt="" src="https://www24.a8.net/svt/bgt?aid=261126348606&wid=015&eno=01&mid=s00000023309003004000&mc=1"></a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGUDO+A0T06A+4ZUQ+HVV0H" alt=""></div>
     <p style="text-align:center;margin:16px 0;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+BH75EQ+586Q+5YJRM" rel="nofollow">【MPNサプリメント】</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BGUDO+BH75EQ+586Q+5YJRM" alt=""></p>
@@ -65,31 +109,69 @@
     <div style="text-align:center;margin:16px 0;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLT+FM1D8Q+4NL2+5ZMCH" rel="nofollow"><img border="0" width="300" height="250" alt="" src="https://www24.a8.net/svt/bgt?aid=261125345944&wid=008&eno=01&mid=s00000021719001006000&mc=1"></a><img border="0" width="1" height="1" src="https://www13.a8.net/0.gif?a8mat=4BGTLT+FM1D8Q+4NL2+5ZMCH" alt=""></div>
     <p style="text-align:center;margin:16px 0;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLT+FN88GA+3T76+5YJRM" rel="nofollow">なりたい体になる為のプロテイン【FIXIT　DAILY BASIC ホエイプロテイン】</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGTLT+FN88GA+3T76+5YJRM" alt=""></p>
     <div style="text-align:center;margin:16px 0;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLT+FN88GA+3T76+601S1" rel="nofollow"><img border="0" width="300" height="250" alt="" src="https://www24.a8.net/svt/bgt?aid=261125345946&wid=008&eno=01&mid=s00000017781001008000&mc=1"></a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BGTLT+FN88GA+3T76+601S1" alt=""></div>
-  </div>
-  <div class="bg-white rounded-2xl border border-stone-200 p-6 mt-6">
-    <h2 class="font-bold text-lg border-l-4 border-red-600 pl-3">関連記事</h2>
-    <ul class="mt-4 space-y-2 leading-relaxed">
-      <li><a href="protein-erabi.html" class="text-stone-600 font-bold underline">プロテインの種類と選び方｜ホエイ・カゼイン・ソイの違いと「続けやすさ」の見方</a></li>
-      <li><a href="yoga.html" class="text-stone-600 font-bold underline">ヨガ・ストレッチ用品の選び方｜マットの厚さ、フォームローラー、ブロック</a></li>
-      <li><a href="sokutei.html" class="text-stone-600 font-bold underline">体組成計の選び方｜測定項目の見方、アプリ連携、測る条件をそろえるコツ</a></li>
-      <li><a href="watch.html" class="text-stone-600 font-bold underline">スマートウォッチの運動活用｜心拍・消費カロリー表示の見方と注意点</a></li>
-    </ul>
-  </div>
+</section>
 
+<div class="memo">
+<p class="memo-label">編集部のメモ</p>
+<p>プロテインは魔法の食品ではなく、食事で足りないたんぱく質を補うための食品です。編集部では、まず普段の食事を振り返ってから、必要な分だけ取り入れる考え方を基本にしています。</p>
+<p class="sign">─ フィットネスラボ編集部</p>
+</div>
+</div>
 
-  <div class="mt-8 text-center">
-    <a href="index.html#articles" class="text-red-600 font-bold underline">記事一覧に戻る</a>
-  </div>
+<div class="author-box">
+<div class="author-mark">フ</div>
+<div>
+<h3>この記事を書いた編集部 ─ フィットネスラボ編集部</h3>
+<p>自宅トレーニング向けグッズの仕様や選び方を、メーカーの公開情報をもとに整理しています。「続く道具選び」をテーマに、置き場所や騒音など住環境の視点も大切にしています。</p>
+</div>
+</div>
+
+<nav class="prevnext">
+<a href="goods.html" class="prev"><span class="dir">← 前の記事</span><span class="ttl">自宅トレーニンググッズの選び方｜ダンベル・バンド・マットのタイプと置き場所</span></a>
+<a href="protein-erabi.html" class="next"><span class="dir">次の記事 →</span><span class="ttl">プロテインの種類と選び方｜ホエイ・カゼイン・ソイの違いと「続けやすさ」の見方</span></a>
+</nav>
+
+<section class="related">
+<div class="related-head"><h2>関連記事</h2></div>
+<ul>
+<li><a href="protein-erabi.html">プロテインの種類と選び方｜ホエイ・カゼイン・ソイの違いと「続けやすさ」の見方<span class="arr">→</span></a></li>
+<li><a href="yoga.html">ヨガ・ストレッチ用品の選び方｜マットの厚さ、フォームローラー、ブロック<span class="arr">→</span></a></li>
+<li><a href="sokutei.html">体組成計の選び方｜測定項目の見方、アプリ連携、測る条件をそろえるコツ<span class="arr">→</span></a></li>
+<li><a href="watch.html">スマートウォッチの運動活用｜心拍・消費カロリー表示の見方と注意点<span class="arr">→</span></a></li>
+</ul>
+</section>
 </main>
 
-<footer class="bg-white border-t border-red-100">
-  <div class="max-w-4xl mx-auto px-4 py-6 text-center text-xs text-stone-500 space-y-2">
-    <p>本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。</p>
-    <p>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
-    <p><a href="privacy.html" class="underline">プライバシーポリシー・運営者情報</a></p>
-    <p>© フィットネスラボ編集部</p>
-  </div>
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">おうちフィットネス<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#categories">カテゴリ</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。</p>
+<p class="foot-note">Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note">© フィットネスラボ編集部</p>
+</div>
 </footer>
 
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.querySelectorAll('ul.check li').forEach(function(li){
+    var box=li.querySelector('input[type="checkbox"]');
+    if(!box)return;
+    box.addEventListener('change',function(){li.classList.toggle('done',box.checked);});
+    li.addEventListener('click',function(e){if(e.target!==box){box.checked=!box.checked;li.classList.toggle('done',box.checked);}});
+  });
+})();
+</script>
 </body>
 </html>
