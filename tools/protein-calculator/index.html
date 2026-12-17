@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>1日のたんぱく質必要量計算ツール｜体重と活動レベルから目安量と食品換算を表示｜おうちフィットネスナビ</title>
 <meta name="description" content="体重と活動レベルを入れるだけで、1日に必要なたんぱく質量の目安と、鶏むね肉・卵・プロテインなど食品への換算を表示する無料ツールです。一般的な目安であり、入力内容はブラウザ内だけで処理され、送信・保存はされません。">
+<link rel="canonical" href="https://omni-labo.github.io/fitness-navi/tools/protein-calculator/">
+<meta property="og:title" content="1日のたんぱく質必要量計算ツール｜おうちフィットネスナビ">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://omni-labo.github.io/fitness-navi/tools/protein-calculator/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -181,7 +185,7 @@ body{background:#fff;}
 <input type="number" id="weight" min="20" max="200" step="0.5" value="65" inputmode="decimal">
 <p class="unit-note">現在の体重を入れてください。減量中の方は、目標体重で計算し直して比べても構いません。</p>
 </div>
-<span class="field-label" id="level-label">活動レベル</span>
+<span class="field-label" id="level-label">目的・活動レベル</span>
 <div class="mode-row" role="radiogroup" aria-labelledby="level-label">
 <label><input type="radio" name="level" value="sedentary">ほとんど運動しない<span class="lv-note">デスクワーク中心・運動習慣なし</span></label>
 <label><input type="radio" name="level" value="light" checked>軽い運動をしている<span class="lv-note">散歩や軽い運動が週1〜2回</span></label>
@@ -226,7 +230,7 @@ body{background:#fff;}
 <section class="disclaimer">
 <h2>ご利用にあたって</h2>
 <ul>
-<li>このツールの数値は、公的な食事摂取基準やスポーツ栄養で一般的に使われる「体重1kgあたり」の目安をもとにした計算です。個人の体格・年齢・健康状態によって適切な量は変わります。</li>
+<li>出典：厚生労働省「日本人の食事摂取基準（2025年版）」（成人のたんぱく質推奨量は18〜64歳で男性65g・女性50g／日、体重1kgあたり約0.9gに相当）と、スポーツ栄養で一般的に使われる「体重1kgあたり」の目安をもとにした計算です。医療上の判断ではなく、一般的な目安としてお使いください。個人の体格・年齢・健康状態によって適切な量は変わります。</li>
 <li>腎臓や肝臓の病気がある方、治療中の方、妊娠中の方は、たんぱく質の量を増やす前に医師や管理栄養士にご相談ください。</li>
 <li>食品のたんぱく質量は、文部科学省「日本食品標準成分表」をもとにした一般的な目安です。部位や調理法、製品によって実際の量は異なります。</li>
 <li>このツールは健康効果を保証するものではありません。まずは食事全体のバランスを整えたうえで、不足分の目安としてお使いください。</li>
